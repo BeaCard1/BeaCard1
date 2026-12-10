@@ -7,30 +7,28 @@
 
 ✦ ─────────── ♡ ─────────── ✦
 
-</div>
 
-## ☾ About me
+<h2 align="center">
+  <img src="https://img.shields.io/badge/♡_ABOUT_ME-1A102B?style=for-the-badge&labelColor=1A102B&color=9333EA" alt="About me"/>
+</h2>
 
-```yaml
-name: Beatriz Cardoso
-location: Brazil
-Area: Cybersecurity and Governance
-Education: Information Security 
+<img align="right" src="./assets/kuromi-hacker.png" width="160"/>
 
-Currently_learning:
-  - CrowdStrike Falcon
-  - CCFA Certification
-  - Threat Hunting
-  - Detection Engineering
+- 💜 **Name:** Beatriz Cardoso
+- 🎓 **Education:** Software Engineering
+- 🛡️ **Focus:** Cybersecurity & Blue Team
+- 🔎 **Interests:** SOC & Threat Hunting
+- 💻 **Currently studying:** CrowdStrike Falcon
+- 🎯 **Next certification:** CCFA
+- 🌙 **Passionate about:** Security Automation
 
-Interests:
-  - Blue Team
-  - Security Operations
-  - Incident Response
-  - Security Automation
-```
+<br clear="all"/>
 
 <div align="center">
+
+✦ ─────────── ♡ ─────────── ✦
+
+</div>
 
 ✦ ─────────── ♡ ─────────── ✦
 
