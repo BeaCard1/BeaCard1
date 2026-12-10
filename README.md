@@ -23,6 +23,8 @@ education: Software Engineering
 current_studies:
   - CrowdStrike Falcon
   - CCFA Certification
+  - Microsoft Defender
+  -  SC-900
   - Threat Hunting
   - Detection Engineering
 interests:
@@ -40,7 +42,7 @@ interests:
 ![CrowdStrike](https://img.shields.io/badge/CrowdStrike-0D1117?style=for-the-badge&logoColor=00FF9C)
 
 ### > current_mission
-
+- [ ] SC-900
 - [ ] CrowdStrike CCFA Certification
 - [ ] SOC Home Lab
 - [ ] Threat Hunting Lab
