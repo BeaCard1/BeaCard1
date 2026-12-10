@@ -14,13 +14,13 @@
 
 <img align="right" src="./assets/kuromi-hacker.png" width="160"/>
 
-- 💜 **Name:** Beatriz Cardoso
-- 🎓 **Education:** Software Engineering
-- 🛡️ **Focus:** Cybersecurity & Blue Team
-- 🔎 **Interests:** SOC & Threat Hunting
-- 💻 **Currently studying:** CrowdStrike Falcon
-- 🎯 **Next certification:** CCFA
-- 🌙 **Passionate about:** Security Automation
+💜 **Name:** Beatriz Cardoso
+🎓 **Education:** Software Engineering
+🛡️ **Focus:** Cybersecurity & Blue Team
+🔎 **Interests:** SOC & Threat Hunting
+💻 **Currently studying:** CrowdStrike Falcon
+🎯 **Next certification:** CCFA
+🌙 **Passionate about:** Security Automation
 
 <br clear="all"/>
 
