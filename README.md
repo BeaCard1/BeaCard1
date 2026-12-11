@@ -75,30 +75,66 @@
 
 <!-- SECURITY PROJECTS -->
 
+
+<!-- SECURITY PROJECTS -->
+
 <h2 align="center">
   <img src="https://img.shields.io/badge/SECURITY_PROJECTS-9333EA?style=for-the-badge" alt="Security Projects"/>
 </h2>
 
-<div align="center">
-
-<img src="./assets/morceguinho.png.jpg" width="220" alt="Cyber Bat"/>
-
-</div>
-
-| Project | Focus | Status |
-| :--- | :--- | :--- |
-| 🛡️ SOC Home Lab | Security Monitoring | Planned |
-| 🦅 CrowdStrike Labs | Endpoint Security | Planned |
-| 🔎 Threat Hunting | Threat Detection | Planned |
-| 💻 Security Automation | Python & APIs | Planned |
-| 📋 Incident Response | Security Playbooks | Planned |
-| 🎯 Detection Engineering | Sigma & MITRE | Planned |
+<table align="center">
+  <tr>
+    <td valign="middle">
+      <table>
+        <tr>
+          <th>Project</th>
+          <th>Focus</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>🛡️ SOC Home Lab</td>
+          <td>Security Monitoring</td>
+          <td>Planned</td>
+        </tr>
+        <tr>
+          <td>🦅 CrowdStrike Labs</td>
+          <td>Endpoint Security</td>
+          <td>Planned</td>
+        </tr>
+        <tr>
+          <td>🔎 Threat Hunting</td>
+          <td>Threat Detection</td>
+          <td>Planned</td>
+        </tr>
+        <tr>
+          <td>💻 Security Automation</td>
+          <td>Python & APIs</td>
+          <td>Planned</td>
+        </tr>
+        <tr>
+          <td>📋 Incident Response</td>
+          <td>Security Playbooks</td>
+          <td>Planned</td>
+        </tr>
+        <tr>
+          <td>🎯 Detection Engineering</td>
+          <td>Sigma & MITRE</td>
+          <td>Planned</td>
+        </tr>
+      </table>
+    </td>
+    <td align="center" valign="middle">
+      <img src="./assets/morceguinho.png.jpg" width="230" alt="Cyber Bat"/>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
 </div>
+
 
 <!-- NEXT CERTIFICATIONS -->
 
