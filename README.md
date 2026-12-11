@@ -9,6 +9,8 @@
 
 </div>
 
+<!-- ABOUT ME -->
+
 <h2 align="center">
   <img src="https://img.shields.io/badge/ABOUT_ME-9333EA?style=for-the-badge" alt="About me"/>
 </h2>
@@ -23,11 +25,11 @@
 
 🔎 **Interests:** SOC & Threat Hunting
 
-💻 **Currently studying:** CrowdStrike Falcon & Microsoft Security Applications 
+💻 **Currently studying:** CrowdStrike Falcon
 
-🎯 **Next certification:** SC-900
+🎯 **Next certification:** CCFA
 
-🌙 **Passionate about:** Security Automation & AI Security 
+🌙 **Passionate about:** Security Automation
 
 <br clear="all"/>
 
@@ -36,6 +38,8 @@
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
 </div>
+
+<!-- TECHNICAL ARSENAL -->
 
 <h2 align="center">
   <img src="https://img.shields.io/badge/TECHNICAL_ARSENAL-9333EA?style=for-the-badge" alt="Technical Arsenal"/>
@@ -58,6 +62,8 @@
 ![MITRE](https://img.shields.io/badge/MITRE_ATT%26CK-9333EA?style=for-the-badge)
 ![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-9333EA?style=for-the-badge)
 ![Incident Response](https://img.shields.io/badge/Incident_Response-9333EA?style=for-the-badge)
+![Detection Engineering](https://img.shields.io/badge/Detection_Engineering-9333EA?style=for-the-badge)
+![Security Automation](https://img.shields.io/badge/Security_Automation-9333EA?style=for-the-badge)
 
 <br clear="all"/>
 
@@ -65,9 +71,15 @@
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
-<h2>
+</div>
+
+<!-- SECURITY PROJECTS -->
+
+<h2 align="center">
   <img src="https://img.shields.io/badge/SECURITY_PROJECTS-9333EA?style=for-the-badge" alt="Security Projects"/>
 </h2>
+
+<div align="center">
 
 <img src="./assets/morceguinho.png.jpg" width="220" alt="Cyber Bat"/>
 
@@ -75,38 +87,42 @@
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| 🛡️ SOC Home Lab | Security Monitoring | In Progress |
-| 🦅 CrowdStrike Labs | Endpoint Security | In Progress |
-| 🔎 Threat Hunting | Threat Detection | Learning :) |
+| 🛡️ SOC Home Lab | Security Monitoring | Planned |
+| 🦅 CrowdStrike Labs | Endpoint Security | Planned |
+| 🔎 Threat Hunting | Threat Detection | Planned |
 | 💻 Security Automation | Python & APIs | Planned |
-| 📋 Incident Response | Security Playbooks | Working on it daily |
+| 📋 Incident Response | Security Playbooks | Planned |
 | 🎯 Detection Engineering | Sigma & MITRE | Planned |
 
 <div align="center">
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
-<h2>
+</div>
+
+<!-- NEXT CERTIFICATIONS -->
+
+<h2 align="center">
   <img src="https://img.shields.io/badge/NEXT_CERTIFICATIONS-9333EA?style=for-the-badge" alt="Next Certifications"/>
 </h2>
-
-</div>
 
 | Certification | Vendor | Status |
 | :--- | :--- | :--- |
 | CCFA | CrowdStrike | 📚 Studying |
-| SC-900 | Microsoft | 🎯 Studying |
+| SC-900 | Microsoft | 🎯 Planned |
 | Security+ | CompTIA | 🎯 Planned |
 
 <div align="center">
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
-<h2>
+</div>
+
+<!-- CURRENT GOALS -->
+
+<h2 align="center">
   <img src="https://img.shields.io/badge/CURRENT_GOALS-9333EA?style=for-the-badge" alt="Current Goals"/>
 </h2>
-
-</div>
 
 - [ ] CrowdStrike CCFA Certification
 - [ ] Microsoft SC-900 Certification
@@ -120,11 +136,17 @@
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
-<h2>
+</div>
+
+<!-- GITHUB ACTIVITY -->
+
+<h2 align="center">
   <img src="https://img.shields.io/badge/GITHUB_ACTIVITY-9333EA?style=for-the-badge" alt="GitHub Activity"/>
 </h2>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BeaCard1&bg_color=0D0714&color=C084FC&line=A855F7&point=E9D5FF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/BeaCard1/BeaCard1/output/snake.svg?cache=2" width="100%" alt="Purple Contribution Snake"/>
 
 <br/>
 
@@ -134,11 +156,19 @@
 
 ✦ ━━━━━━━━━━━ ♡ ━━━━━━━━━━━ ✦
 
+</div>
+
+<!-- FOOTER -->
+
+<div align="center">
+
 <img src="./assets/acessgranded.png.jpg" width="250" alt="Access Granted"/>
 
 <br/>
 
 **MONITOR // DETECT // INVESTIGATE // DEFEND**
+
+✧ Protecting the digital world, one alert at a time. ✧
 
 Thanks for visiting my digital world! ♡
 
