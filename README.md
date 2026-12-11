@@ -19,7 +19,7 @@
 
 💜 **Name:** Beatriz Cardoso
 
-🎓 **Education:** Software Engineering
+🎓 **Education:** Associate Degree in Information Security
 
 🛡️ **Focus:** Cybersecurity & Blue Team
 
@@ -27,7 +27,7 @@
 
 💻 **Currently studying:** CrowdStrike Falcon
 
-🎯 **Next certification:** CCFA
+🎯 **Next certification:** SC-900 & CCFA
 
 🌙 **Passionate about:** Security Automation
 
