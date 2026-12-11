@@ -23,11 +23,11 @@
 
 🔎 **Interests:** SOC & Threat Hunting
 
-💻 **Currently studying:** CrowdStrike Falcon
+💻 **Currently studying:** CrowdStrike Falcon & Microsoft Security Applications 
 
-🎯 **Next certification:** CCFA
+🎯 **Next certification:** SC-900
 
-🌙 **Passionate about:** Security Automation
+🌙 **Passionate about:** Security Automation & AI Security 
 
 <br clear="all"/>
 
@@ -75,11 +75,11 @@
 
 | Project | Focus | Status |
 | :--- | :--- | :--- |
-| 🛡️ SOC Home Lab | Security Monitoring | Planned |
-| 🦅 CrowdStrike Labs | Endpoint Security | Planned |
-| 🔎 Threat Hunting | Threat Detection | Planned |
+| 🛡️ SOC Home Lab | Security Monitoring | In Progress |
+| 🦅 CrowdStrike Labs | Endpoint Security | In Progress |
+| 🔎 Threat Hunting | Threat Detection | Learning :) |
 | 💻 Security Automation | Python & APIs | Planned |
-| 📋 Incident Response | Security Playbooks | Planned |
+| 📋 Incident Response | Security Playbooks | Working on it daily |
 | 🎯 Detection Engineering | Sigma & MITRE | Planned |
 
 <div align="center">
@@ -95,7 +95,7 @@
 | Certification | Vendor | Status |
 | :--- | :--- | :--- |
 | CCFA | CrowdStrike | 📚 Studying |
-| SC-900 | Microsoft | 🎯 Planned |
+| SC-900 | Microsoft | 🎯 Studying |
 | Security+ | CompTIA | 🎯 Planned |
 
 <div align="center">
